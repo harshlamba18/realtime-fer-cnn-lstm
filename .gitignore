@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Datasets and processed data
+data/
+*.npy
+
+# Trained models
+models/*.keras
+models/*.h5
+models/*.onnx
+models/*.tflite
+
+# Operating system files
+.DS_Store
+Thumbs.db
