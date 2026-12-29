@@ -18,7 +18,7 @@ models/*.keras
 models/*.h5
 models/*.onnx
 models/*.tflite
-
+assets
 # Operating system files
 .DS_Store
 Thumbs.db
