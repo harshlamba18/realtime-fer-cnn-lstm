@@ -1,0 +1,46 @@
+{
+    "dataset": "RAVDESS",
+    "cnn_model": "static_cnn.keras",
+    "cnn_experiment": "Experiment 7 Best Accuracy",
+    "seed": 42,
+    "sequence_length": 10,
+    "embedding_dimension": 1280,
+    "embedding_layer": "embedding_layer",
+    "image_size": [
+        224,
+        224
+    ],
+    "color_mode": "RGB",
+    "pixel_range": [
+        0,
+        255
+    ],
+    "embedding_dtype": "float32",
+    "sampling": {
+        "method": "uniform",
+        "start_ratio": 0.1,
+        "end_ratio": 0.85
+    },
+    "face_detection": {
+        "model": "BlazeFace Short Range",
+        "min_confidence": 0.5,
+        "padding": 0.15,
+        "alignment_threshold_degrees": 10.0
+    },
+    "num_classes": 7,
+    "emotion_labels": [
+        "Angry",
+        "Disgust",
+        "Fear",
+        "Happy",
+        "Neutral",
+        "Sad",
+        "Surprise"
+    ],
+    "dataset_size": {
+        "train": 832,
+        "validation": 208,
+        "test": 208,
+        "total": 1248
+    }
+}
