@@ -22,3 +22,8 @@ assets
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Extracted feature sequences
+*.npz
+sequence_checkpoints/
+sequence_dataset/
